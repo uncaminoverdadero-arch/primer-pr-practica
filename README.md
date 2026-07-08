@@ -10,4 +10,4 @@ Es un ejemplo mínimo pensado para practicar contribuciones sin riesgo antes de 
 
 1. Crea una rama nueva.
 2. Haz tus cambios.
-3. Abre un Pull Request describiendo qu es lo que hiciste.
+3. Abre un Pull Request describiendo qué es lo que hiciste.
